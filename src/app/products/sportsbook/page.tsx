@@ -216,7 +216,7 @@ export default function SportsbookPage() {
               </div>
 
               {/* Highest Engagement — badminton photo */}
-              <div className="sb-card sb-sport-card" style={{ background:"#0a0b14", border:"1px solid rgba(168,85,247,0.2)",
+              <div className="sb-card sb-sport-card" style={{ border:"1px solid rgba(168,85,247,0.2)",
                 borderRadius:"16px", minHeight:"200px", overflow:"hidden", position:"relative",
                 background:"linear-gradient(135deg, #0d1420 0%, #0a1530 100%)" }}>
                 <Image src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=600&q=70"
