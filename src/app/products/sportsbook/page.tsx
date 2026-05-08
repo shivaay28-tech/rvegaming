@@ -8,11 +8,11 @@ import Link from "next/link";
 
 /* ─── Sport photos from Unsplash ─── */
 const sports = [
-  { id: "cricket",  name: "Cricket",          img: "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=500&q=80" },
-  { id: "football", name: "Football",         img: "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=500&q=80" },
-  { id: "tennis",   name: "Tennis",           img: "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=500&q=80" },
-  { id: "horse",    name: "Horse Racing",     img: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" },
-  { id: "grey",     name: "Greyhound Racing", img: "https://images.unsplash.com/photo-1560807707-8cc77767d783?w=500&q=80" },
+  { id: "cricket",  name: "Cricket",          img: "/sports/sport_cricket.png" },
+  { id: "football", name: "Football",         img: "/sports/sport_football.png" },
+  { id: "tennis",   name: "Tennis",           img: "/sports/sport_tennis.png" },
+  { id: "horse",    name: "Horse Racing",     img: "/sports/sport_horse_racing.png" },
+  { id: "grey",     name: "Greyhound Racing", img: "/sports/sport_greyhound.png" },
 ];
 
 /* ─── SVG icons for top 3 feature cards ─── */
@@ -158,7 +158,7 @@ export default function SportsbookPage() {
                 </div>
                 {/* Cricket photo at bottom */}
                 <div style={{ position:"relative", height:"110px", borderRadius:"10px", overflow:"hidden", marginTop:"16px" }}>
-                  <Image src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=600&q=70"
+                  <Image src="/sports/sport_data_feeds.png"
                     alt="Cricket" fill style={{ objectFit:"cover", filter:"brightness(0.6) saturate(1.4)" }} sizes="400px"/>
                   <div style={{ position:"absolute", inset:0, background:"linear-gradient(to right, rgba(8,10,20,0.5) 0%, transparent 100%)" }}/>
                 </div>
@@ -219,7 +219,7 @@ export default function SportsbookPage() {
               <div className="sb-card sb-sport-card" style={{ border:"1px solid rgba(168,85,247,0.2)",
                 borderRadius:"16px", minHeight:"200px", overflow:"hidden", position:"relative",
                 background:"linear-gradient(135deg, #0d1420 0%, #0a1530 100%)" }}>
-                <Image src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=600&q=70"
+                <Image src="/sports/sport_live_events.png"
                   alt="Live Events" fill style={{ objectFit:"cover", filter:"brightness(0.5) saturate(1.3)",
                   transition:"transform 0.4s ease" }} sizes="400px"/>
                 <div className="sb-sport-overlay" style={{ position:"absolute", inset:0,
